@@ -197,7 +197,7 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0}
 @media (max-width:760px){.steps.four{grid-template-columns:1fr 1fr}}
 .about .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px}
 .about h2{font-size:clamp(36px,4.6vw,56px);margin-top:12px}
-.about .lede{font-family:var(--display);font-size:26px;line-height:1.35;margin:0}
+.about .lede{font-family:var(--display);font-size:26px;line-height:1.35;margin:0 0 20px}
 .about-body p{margin:0 0 18px;max-width:62ch}
 .about-body p:not(.lede){color:var(--mute)}
 .facts{margin:28px 0 0;border-top:1px solid var(--fg)}
@@ -224,3 +224,18 @@ ol.steps{list-style:none;margin:12px 0 0;padding:0}
 .cv b{display:inline-block;width:56px;font-weight:500;font-variant-numeric:tabular-nums}
 .label-note{font-size:13px;color:var(--mute);border-top:1px solid var(--rule);padding-top:16px;margin-top:40px}
 @media (max-width:900px){.bio{grid-template-columns:1fr;gap:24px}}
+
+/* track record */
+.record{background:var(--card);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.rec{list-style:none;margin:0;padding:0;border-top:1px solid var(--fg)}
+.rec a{display:grid;grid-template-columns:170px minmax(0,1fr) 220px 70px;gap:20px;align-items:baseline;padding:18px 0;border-bottom:1px solid var(--rule);text-decoration:none}
+.rec a:hover .t b{color:var(--accent)}
+.rec .d{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.rec .t{font-size:14.5px;color:var(--mute)}
+.rec .t b{display:block;font-family:var(--display);font-size:24px;font-weight:500;color:var(--fg);line-height:1.2}
+.rec .v{font-size:14px;color:var(--mute)}
+.rec .go{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);text-align:right}
+.rec-cols{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-top:40px}
+.rec-cols ul{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:10px;font-size:14.5px;color:var(--mute)}
+.rec-cols b{color:var(--fg);font-weight:500;margin-right:6px}
+@media (max-width:820px){.rec a{grid-template-columns:1fr;gap:4px}.rec .go{text-align:left}.rec-cols{grid-template-columns:1fr}}
