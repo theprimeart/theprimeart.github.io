@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sinopia — 작가를 위한 보도자료와 영문 텍스트</title><meta name="description" content="국내와 해외로 활동하는 작가를 위한 국문·영문 보도자료, 작가노트, 프레스킷 페이지.">
+<meta property="og:title" content="Sinopia — 작가를 위한 보도자료와 영문 텍스트"><meta property="og:description" content="국내와 해외로 활동하는 작가를 위한 국문·영문 보도자료, 작가노트, 프레스킷 페이지.">
+<link rel="canonical" href="https://sinopia.art/ko/">
+<link rel="alternate" hreflang="en" href="https://sinopia.art/"><link rel="alternate" hreflang="ko" href="https://sinopia.art/ko/"><link rel="alternate" hreflang="x-default" href="https://sinopia.art/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23a4442b'/%3E%3Ctext x='16' y='22' font-size='17' text-anchor='middle' fill='white' font-family='Arial'%3ES%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{--bg:#fff;--ink:#111;--mute:#6b6b6b;--rule:#e6e6e6;--earth:#a4442b;--f:"Pretendard Variable",Pretendard,-apple-system,"Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.7 var(--f);letter-spacing:-.005em;word-break:keep-all;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+h1,h2,h3{font-weight:500;letter-spacing:-.02em;line-height:1.15;margin:0;text-wrap:balance}
+.in{max-width:1320px;margin-inline:auto;padding-inline:clamp(20px,4vw,56px)}
+.k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin:0 0 18px}
+section{padding-block:clamp(72px,10vw,140px);border-top:1px solid var(--rule)}
+.note{display:inline-block;font-size:12px;color:var(--earth);border:1px solid currentColor;padding:2px 8px;margin-bottom:14px}
+:focus-visible{outline:2px solid var(--earth);outline-offset:3px}
+/* header */
+.bar{position:sticky;top:0;z-index:9;background:rgba(255,255,255,.94);backdrop-filter:blur(8px)}
+.bar .in{display:flex;align-items:center;gap:36px;height:76px}
+.mark{font-weight:500;font-size:19px;letter-spacing:.32em;text-decoration:none}
+.nav{display:flex;gap:30px;margin-inline-start:auto;font-size:14px}.nav a{text-decoration:none;color:var(--mute)}.nav a:hover{color:var(--ink)}
+.lang{font-size:13px;text-decoration:none;color:var(--mute)}.lang:hover{color:var(--ink)}
+@media(max-width:860px){.nav{display:none}.lang{margin-inline-start:auto}}
+/* hero */
+.hero{border-top:0;padding-block:clamp(48px,8vw,110px) clamp(64px,9vw,120px)}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(32px,6vw,96px);align-items:end}
+.hero h1{font-size:clamp(40px,6.2vw,88px);font-weight:400;letter-spacing:-.035em}
+.hero .sub{font-size:clamp(17px,1.5vw,20px);color:var(--mute);max-width:40ch;margin:32px 0 40px}
+.def{font-size:13px;color:var(--mute);border-top:1px solid var(--ink);padding-top:14px;margin:18px 0 0;max-width:46ch}
+.def i{color:var(--ink);font-style:normal;font-weight:500}
+.fig svg{display:block;width:100%;height:auto}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr}}
+.cta{display:inline-flex;align-items:center;gap:12px;font-size:15px;text-decoration:none;border-bottom:1px solid var(--ink);padding-bottom:4px}
+.cta:hover{color:var(--earth);border-color:var(--earth)}
+/* services */
+.head{display:grid;grid-template-columns:1fr 1fr;gap:40px;margin-bottom:clamp(40px,6vw,80px)}
+.head h2{font-size:clamp(30px,3.6vw,52px);font-weight:400}
+.head p{margin:0;color:var(--mute);max-width:52ch;align-self:end}
+@media(max-width:860px){.head{grid-template-columns:1fr}}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.svc article{padding:28px 28px 8px 0;border-right:1px solid var(--rule)}.svc article+article{padding-left:28px}.svc article:last-child{border-right:0}
+.svc .n{font-size:13px;color:var(--mute)}
+.svc h3{font-size:24px;margin:10px 0 14px}
+.svc p{color:#333;margin:0 0 16px}
+.svc ul{list-style:none;padding:0;margin:0 0 20px;font-size:14px;color:var(--mute)}
+.svc li{padding:7px 0;border-top:1px solid var(--rule)}
+@media(max-width:960px){.svc{grid-template-columns:1fr}.svc article,.svc article+article{padding:28px 0;border-right:0;border-bottom:1px solid var(--rule)}}
+/* principles */
+.pr{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.pr div{border-top:1px solid var(--ink);padding-top:16px}
+.pr b{display:block;font-weight:500;font-size:17px;margin-bottom:8px}
+.pr p{margin:0;color:var(--mute);font-size:15px}
+@media(max-width:960px){.pr{grid-template-columns:1fr 1fr}}@media(max-width:560px){.pr{grid-template-columns:1fr}}
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);counter-reset:s;border-top:1px solid var(--rule)}
+.steps li{list-style:none;padding:24px 24px 0 0;counter-increment:s}
+.steps li::before{content:"0" counter(s);display:block;font-size:13px;color:var(--earth);margin-bottom:28px}
+.steps b{display:block;font-weight:500;font-size:18px;margin-bottom:6px}.steps p{margin:0;color:var(--mute);font-size:15px}
+.steps{padding:0;margin:0}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr;row-gap:32px}}
+/* sample */
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid var(--rule)}
+.doc{padding:clamp(24px,3vw,44px)}.doc+.doc{border-left:1px solid var(--rule)}
+.doc .k{margin-bottom:22px}
+.doc h3{font-size:22px;margin-bottom:14px}
+.doc p{color:#333;font-size:15px;margin:0 0 12px}
+.ph{color:var(--mute)}
+@media(max-width:860px){.pair{grid-template-columns:1fr}.doc+.doc{border-left:0;border-top:1px solid var(--rule)}}
+/* press kit */
+.kit{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(32px,5vw,80px);align-items:start}
+.kit .img svg{display:block;width:100%;height:auto}
+.kit .cap{font-size:13px;color:var(--mute);margin-top:10px}
+.kit dl{display:grid;grid-template-columns:140px 1fr;margin:24px 0 0;border-top:1px solid var(--ink)}
+.kit dt,.kit dd{padding:12px 0;border-bottom:1px solid var(--rule);margin:0;font-size:15px}.kit dt{color:var(--mute)}
+.kit h3{font-size:clamp(28px,3vw,40px);font-weight:400}
+@media(max-width:860px){.kit{grid-template-columns:1fr}}
+/* about */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px)}
+.about h2{font-size:clamp(30px,3.6vw,52px);font-weight:400}
+.about p{margin:0 0 16px;color:#333}
+@media(max-width:860px){.about{grid-template-columns:1fr}}
+/* open call + contact */
+.oc{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.oc h2{font-size:clamp(30px,3.6vw,52px);font-weight:400}
+form{display:grid;gap:14px}
+label{font-size:13px;color:var(--mute)}
+input,textarea,select{width:100%;font:inherit;border:0;border-bottom:1px solid var(--ink);padding:10px 0;background:transparent;border-radius:0}
+textarea{min-height:110px;resize:vertical}
+button{justify-self:start;font:inherit;font-size:15px;background:var(--ink);color:#fff;border:0;padding:13px 26px;cursor:pointer}button:hover{background:var(--earth)}
+.msg{font-size:14px;color:var(--earth);min-height:1em;margin:0}
+@media(max-width:860px){.oc{grid-template-columns:1fr}}
+footer{border-top:1px solid var(--ink);padding-block:36px 56px;font-size:13px;color:var(--mute)}
+footer .in{display:grid;grid-template-columns:1fr 1fr;gap:24px}footer p{margin:0 0 6px}
+@media(max-width:700px){footer .in{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<script>{
+const key='sinopia-lang';let saved=null;try{saved=localStorage.getItem(key)}catch(e){}
+const want=saved||((navigator.languages||[navigator.language||'en']).some(l=>/^ko/i.test(l))?'ko':'en');
+let done=null;try{done=sessionStorage.getItem('sinopia-redirected')}catch(e){}
+if(want!=='ko'&&!done){try{sessionStorage.setItem('sinopia-redirected','1')}catch(e){}location.replace('../'+(want==='ko'?'ko/':'')+location.hash)}
+}</script>
+<header class="bar"><div class="in">
+<a class="mark" href="./">SINOPIA</a>
+<nav class="nav" aria-label="Main">
+<a href="#services">서비스</a><a href="#sample">샘플</a><a href="#presskit">프레스킷</a><a href="#process">진행 방식</a><a href="#about">소개</a><a href="#contact">문의</a>
+</nav>
+<a class="lang" href="../" data-lang="en" lang="en">English</a>
+</div></header>
+<main>
+<section class="hero"><div class="in grid">
+<div>
+<p class="k">작가를 위한 보도자료와 텍스트</p>
+<h1>작품이 보이기 전,<br>먼저 그어지는 선.</h1>
+<p class="sub">국문·영문 보도자료, 작가노트, 프레스킷 페이지 — 국내와 해외에서 전시하는 작가를 위해 씁니다.</p>
+<a class="cta" href="#contact">견적 요청 <span aria-hidden="true">→</span></a>
+</div>
+<div class="fig"><svg viewBox="0 0 520 620" role="img" aria-label="붉은 흙빛 밑그림 선">
+<g fill="none" stroke="#a4442b" stroke-linecap="round" stroke-linejoin="round">
+<path d="M96 540C120 420 118 300 150 210s96-128 150-120 92 70 86 150-52 150-46 230 40 96 62 90" stroke-width="2.2"/>
+<path d="M150 212c34 30 86 34 128 12" stroke-width="1.4" opacity=".8"/>
+<path d="M300 92c-8 40 4 84 30 112" stroke-width="1.2" opacity=".7"/>
+<path d="M120 400c60-12 140-8 240 18" stroke-width="1.1" opacity=".55"/>
+<path d="M60 560h400" stroke-width="1" opacity=".5"/>
+<path d="M210 300c-6 50 2 110 22 160" stroke-width="1" opacity=".5" stroke-dasharray="3 7"/>
+</g>
+<g stroke="#111" stroke-width=".6" opacity=".35"><path d="M40 40h440v540H40z" fill="none"/></g>
+</svg>
+<p class="def"><i>sinopia</i> — 프레스코 벽화 아래에 붉은 흙빛 안료로 먼저 그리는 밑그림.</p></div>
+</div></section>
+<section id="services"><div class="in">
+<p class="k">서비스</p>
+<div class="head"><h2>한 명의 에디터가 직접 쓰는 세 가지 서비스.</h2>
+<p>비용은 작업 전에 개별 견적으로 안내하며, 합의한 견적 외에는 어떤 비용도 받지 않습니다.</p></div>
+<div class="svc"><article><span class="n">01</span><h3>보도자료</h3><p>개인전, 아트페어 참가, 수상처럼 보도할 계기가 있을 때 씁니다. 국문과 영문을 따로 쓰고, 한쪽을 그대로 옮기지 않습니다.</p><ul><li>국문: 국내 뉴스와이어 배포, 네이버·구글 검색 노출</li><li>영문: 해외 뉴스와이어(EIN Presswire) 배포</li><li>게재 링크를 모두 정리한 배포 결과 보고서</li><li>기자 기사화는 보장하지 않습니다</li></ul></article><article><span class="n">02</span><h3>작가 텍스트</h3><p>작가노트, 약력, 전시 서문을 국문 자료를 바탕으로 영문으로 새로 씁니다. 해외 독자가 각 이력의 무게를 알 수 있게 풀어 씁니다.</p><ul><li>작가노트 — 짧은 버전과 긴 버전</li><li>국제 형식의 약력과 이력</li><li>수정 1회</li><li>아트페어·갤러리·레지던시 지원에 바로 사용</li></ul></article><article><span class="n">03</span><h3>프레스킷 페이지</h3><p>큐레이터나 갤러리가 요청하는 자료를 한 페이지에 모아, 어떤 지원서에도 주소 하나로 보낼 수 있게 합니다.</p><ul><li>약력, 작가노트, 이력, 보도자료, 대표작</li><li>문의는 작가에게 바로 연결</li><li>판매 수수료 없음</li><li>보도자료·작가 텍스트 서비스에 포함</li></ul></article></div>
+</div></section>
+<section><div class="in">
+<p class="k">원칙</p>
+<div class="pr"><div><b>지킬 수 없는 약속은 하지 않습니다</b><p>뉴스와이어는 보도자료를 게재할 뿐이고, 기사는 기자가 씁니다. 그 차이를 처음부터 분명히 말씀드립니다.</p></div><div><b>정해진 견적</b><p>시작 전에 전체 비용을 알려 드리며, 추가 비용은 없습니다.</p></div><div><b>작품과 글의 권리는 작가에게</b><p>이미지 저작권은 작가에게 있고, 저희가 쓴 글도 작가가 어디서든 쓸 수 있습니다.</p></div><div><b>약속 대신 보고서</b><p>모든 배포는 게재 링크를 정리한 보고서로 마무리합니다.</p></div></div>
+</div></section>
+<section id="sample"><div class="in">
+<p class="k">샘플</p>
+<div class="head"><h2>하나의 전시,<br>두 개의 보도자료.</h2>
+<p>국문과 영문 보도자료는 읽는 사람이 다르기 때문에 따로 씁니다. 실제 샘플과 배포 결과 보고서를 이곳에 공개할 예정입니다.</p></div>
+<span class="note">레이아웃 예시 — 실제 샘플 원고는 추가 예정</span>
+<div class="pair">
+<div class="doc" lang="ko"><p class="k">국문 보도자료</p><h3>서울아트나우, [전시명] 개최</h3>
+<p class="ph">[전시 기간·장소] — 국내 독자와 기자를 위해 전시의 계기와 작가의 이력을 중심으로 씁니다.</p>
+<p class="ph">[본문 2~3문단]</p></div>
+<div class="doc" lang="en"><p class="k">English release</p><h3>[Exhibition title] opens at [venue], Seoul</h3>
+<p class="ph">[Dates · venue] — Written for an international reader: each Korean institution and award is introduced so its weight is clear.</p>
+<p class="ph">[2–3 paragraphs]</p></div>
+</div>
+</div></section>
+<section id="presskit"><div class="in kit">
+<div class="img"><svg viewBox="0 0 480 560" role="img" aria-label="작품 이미지 예시">
+<rect x="0" y="0" width="480" height="560" fill="#fff" stroke="#e6e6e6"/>
+<g transform="translate(70 70)"><rect width="340" height="420" fill="#ece9e3"/>
+<path d="M40 330c60-90 130-140 260-150" stroke="#2b2b2b" stroke-width="3" fill="none"/>
+<circle cx="230" cy="150" r="56" fill="#a4442b" opacity=".85"/></g>
+</svg><p class="cap">레이아웃 예시 — 실제 작가가 아닙니다</p></div>
+<div>
+<p class="k">프레스킷 페이지</p>
+<h3>작가 이름</h3>
+<p style="color:var(--mute);margin:10px 0 0">회화, 서울</p>
+<dl>
+<dt>작가노트</dt><dd>짧은 버전 · 긴 버전</dd>
+<dt>약력</dt><dd>학력, 전시, 수상</dd>
+<dt>보도자료</dt><dd>국문·영문 보도자료와 게재 링크</dd>
+<dt>작품</dt><dd>작품명, 연도, 재료, 크기</dd>
+<dt>연락</dt><dd>작가 작업실로 직접 연결</dd>
+</dl>
+</div>
+</div></section>
+<section id="process"><div class="in">
+<p class="k">진행 방식</p>
+<ol class="steps"><li><b>문의</b><p>전시나 필요한 텍스트를 알려 주세요.</p></li><li><b>견적</b><p>확정 견적과 간단한 질문지를 보내 드립니다.</p></li><li><b>초안</b><p>초안을 확인하시고, 수정은 1회 포함됩니다.</p></li><li><b>배포·보고</b><p>배포 후 프레스킷 페이지를 열고 결과 보고서를 보내 드립니다.</p></li></ol>
+</div></section>
+<section id="about"><div class="in about">
+<div><p class="k">소개</p><h2>설립자 이윤정</h2></div>
+<div>
+<p>이윤정은 서울의 현대미술 갤러리 서울아트나우의 대표이며, 1984년 창간된 미술 월간지 《월간미술세계》에 글을 기고하고 있습니다.</p>
+<p>미술에 앞서 25년간 외국계 기업에서 마케팅을 해 왔습니다. Sinopia는 작품을 이해하는 글과 그 글을 알맞은 독자 앞에 내놓는 일을 함께 합니다.</p>
+</div>
+</div></section>
+<section id="opencall"><div class="in oc">
+<div><p class="k">오픈콜 2027</p><h2>준비 중입니다.</h2></div>
+<div><p style="color:var(--mute);margin:0 0 18px">실명 심사위원, 접수 건수 공개, 사전에 확정한 상금으로 준비하고 있습니다. 이메일을 남기시면 열릴 때 알려 드립니다.</p>
+<form class="js-form" data-kind="notify"><label for="n-ko">Email</label><input id="n-ko" type="email" required autocomplete="email"><button type="submit">알림 받기</button><p class="msg" role="status"></p></form></div>
+</div></section>
+<section id="contact"><div class="in oc">
+<div><p class="k">문의</p><h2>견적을 요청하세요.</h2></div>
+<form class="js-form" data-kind="enquiry">
+<label for="c1-ko">이름</label><input id="c1-ko" required autocomplete="name">
+<label for="c2-ko">Email</label><input id="c2-ko" type="email" required autocomplete="email">
+<label for="c3-ko">서비스</label><select id="c3-ko"><option>보도자료</option><option>작가 텍스트</option><option>아직 모르겠어요</option></select>
+<label for="c4-ko">전시나 필요한 텍스트를 간단히 적어 주세요</label><textarea id="c4-ko"></textarea>
+<button type="submit">보내기</button><p class="msg" role="status"></p>
+</form>
+</div></section>
+</main>
+<footer><div class="in">
+<div><p style="color:var(--ink);letter-spacing:.3em">SINOPIA</p><p>작가를 위한 보도자료와 텍스트</p></div>
+<div><p>상호·대표자·사업자등록번호·주소·연락처는 오픈 전에 표기합니다.</p><p>© 2027 Sinopia</p></div>
+</div></footer>
+<script>
+document.querySelectorAll('[data-lang]').forEach(a=>a.addEventListener('click',()=>{try{localStorage.setItem('sinopia-lang',a.dataset.lang)}catch(e){}}));
+document.querySelectorAll('.js-form').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();f.querySelector('.msg').textContent='시안 단계라 아직 양식이 연결되어 있지 않습니다.'}));
+</script>
+</body></html>
