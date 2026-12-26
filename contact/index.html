@@ -108,6 +108,16 @@ form .btn{justify-self:start}
 .list .item{display:grid;grid-template-columns:160px 1fr 160px;gap:24px;padding:20px 0;border-bottom:1px solid var(--rule)}
 .list .item span{color:var(--mute);font-size:14px}
 @media(max-width:700px){.list .item{grid-template-columns:1fr;gap:4px}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chip{font:inherit;font-size:14px;background:#fff;border:1px solid var(--rule);padding:8px 16px;cursor:pointer}.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.opps{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.opp{border-top:1px solid var(--ink);padding-top:18px}.opp[hidden]{display:none}
+.oh{display:flex;gap:10px;align-items:center;margin-bottom:12px;font-size:12px}
+.tag{letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+.st{padding:2px 8px;border:1px solid currentColor}.st.open{color:var(--earth)}.st.upcoming{color:var(--mute)}
+.opp h3{font-size:24px;margin-bottom:6px}.opp .org{color:var(--mute);font-size:14px;margin:0 0 14px}
+.opp dl{display:grid;grid-template-columns:110px 1fr;margin:0;font-size:14px}.opp dt,.opp dd{margin:0;padding:8px 0;border-bottom:1px solid var(--rule)}.opp dt{color:var(--mute)}
+@media(max-width:900px){.opps{grid-template-columns:1fr}}
 footer{border-top:1px solid var(--ink);padding-block:48px 64px;font-size:14px}
 footer .in{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:32px}
 footer b{display:block;font-weight:500;margin-bottom:12px}
